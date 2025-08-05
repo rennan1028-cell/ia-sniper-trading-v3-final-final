@@ -1,1 +1,8 @@
-// Conteúdo do arquivo: styles.css
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #0b1120;
+  color: white;
+  text-align: center;
+  padding: 2rem;
+}

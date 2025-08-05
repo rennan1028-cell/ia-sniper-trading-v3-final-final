@@ -1,1 +1,2 @@
-// Conteúdo do arquivo: telegram.js
+
+// Integração com Telegram (bot) será adicionada aqui
