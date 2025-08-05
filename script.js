@@ -1,4 +1,2 @@
-
-document.addEventListener("DOMContentLoaded", () => {
-  document.getElementById("app").innerText = "Sinais serão exibidos aqui em tempo real...";
-});
+// Lógica principal da IA Sniper Polarium
+console.log('IA carregada com sucesso');

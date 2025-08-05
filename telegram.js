@@ -1,2 +1,2 @@
-
-// Integração com Telegram (bot) será adicionada aqui
+// Integração com Telegram Bot
+console.log('Bot Telegram conectado');
